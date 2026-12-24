@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey folks, I'm GaryWaffle 📚
 
-<!--
-**GaryWaffle/GaryWaffle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Android developer.
 
-Here are some ideas to get you started:
+> Yo, I'm a software architect. Linux and self-hosting. Loves camping. Native Danish, conversational Serbian. 🍃 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+
+- type systems
+- APIs
+
+### Toolbox
+
+- Perl
+- C
+- PHP
+- TypeScript & Node.js
+- JavaScript & Node.js
+- SQL & PostgreSQL
+
+### Languages
+
+- Speaks Indonesian
+
+### Who am I
+
+- 🔭 Currently building a parser for an obscure format
+- 🗣️ Learning Lithuanian
+- 🌱 Learning Hindi and Greek
